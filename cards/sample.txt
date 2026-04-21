@@ -1,0 +1,14 @@
+Q: What is the capital of Mongolia?
+A: Ulaanbaatar
+
+Q: What is 2 + 2?
+A: 4
+
+Q: What language is Java?
+A: Object-oriented
+
+Q: What does HTML stand for?
+A: HyperText Markup Language
+
+Q: What is the boiling point of water in Celsius?
+A: 100
